@@ -1,0 +1,4 @@
+com\dhruv\swiss\service\CsvParserTest.class
+com\dhruv\swiss\service\OrganizationBuilderTest.class
+com\dhruv\swiss\service\SalaryAnalyzerTest.class
+com\dhruv\swiss\service\ReportingAnalyzerTest.class
